@@ -1,0 +1,1104 @@
+[
+  {
+    "scheme_id": 1,
+    "slug": "pm-kisan",
+    "name": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)",
+    "level": "Central",
+    "state": "All India",
+    "department": "Ministry of Agriculture and Farmers Welfare",
+    "category": "Agriculture",
+    "description": "Central sector income support scheme providing direct financial assistance to landholding farmer families across India.",
+    "benefits": "Rs. 6,000 per year in three equal installments of Rs. 2,000 every four months via Direct Benefit Transfer (DBT).",
+    "application_url": "https://pmkisan.gov.in/",
+    "eligibility_rules": [
+      {
+        "field": "occupation",
+        "operator": "==",
+        "expected_value": "Farmer",
+        "explanation": "Applicant must belong to a landholding farmer family."
+      },
+      {
+        "field": "owns_cultivable_land",
+        "operator": "==",
+        "expected_value": true,
+        "explanation": "Family must hold cultivable land in their name."
+      },
+      {
+        "field": "is_income_tax_payer",
+        "operator": "==",
+        "expected_value": false,
+        "explanation": "Income tax payers are excluded from PM-KISAN."
+      },
+      {
+        "field": "is_govt_employee",
+        "operator": "==",
+        "expected_value": false,
+        "explanation": "Serving or retired government employees (except Class IV/MTS) are excluded."
+      }
+    ],
+    "required_documents": [
+      { "document_name": "Aadhaar Card", "requirement_type": "Mandatory" },
+      { "document_name": "Landholding / Land Ownership Papers (Khasra/Khatauni)", "requirement_type": "Mandatory" },
+      { "document_name": "Savings Bank Account Passbook", "requirement_type": "Mandatory" },
+      { "document_name": "Aadhaar-linked Mobile Number (for e-KYC)", "requirement_type": "Mandatory" }
+    ],
+    "source": {
+      "source_url": "https://www.myscheme.gov.in/schemes/pm-kisan",
+      "verification_date": "2026-12-05",
+      "verification_status": "Verified"
+    }
+  },
+  {
+    "scheme_id": 2,
+    "slug": "ab-pmjay",
+    "name": "Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana (AB-PMJAY)",
+    "level": "Central",
+    "state": "All India",
+    "department": "Ministry of Health and Family Welfare",
+    "category": "Healthcare",
+    "description": "World's largest health assurance scheme providing cashless secondary and tertiary hospitalization coverage to vulnerable families.",
+    "benefits": "Health insurance cover of Rs. 5,00,000 per family per year across empanelled public and private hospitals, plus additional top-up for senior citizens aged 70+.",
+    "application_url": "https://beneficiary.nha.gov.in/",
+    "eligibility_rules": [
+      {
+        "field": "secc_or_state_eligible",
+        "operator": "==",
+        "expected_value": true,
+        "explanation": "Family must be listed in SECC deprivation/occupational categories or approved state beneficiary lists."
+      },
+      {
+        "field": "citizenship",
+        "operator": "==",
+        "expected_value": "Indian",
+        "explanation": "Must be an Indian resident family."
+      }
+    ],
+    "required_documents": [
+      { "document_name": "Aadhaar Card", "requirement_type": "Mandatory" },
+      { "document_name": "Ration Card or Family ID Document", "requirement_type": "Mandatory" },
+      { "document_name": "Aadhaar-linked Mobile Number", "requirement_type": "Mandatory" }
+    ],
+    "source": {
+      "source_url": "https://www.myscheme.gov.in/schemes/ab-pmjay",
+      "verification_date": "2026-12-05",
+      "verification_status": "Verified"
+    }
+  },
+  {
+    "scheme_id": 3,
+    "slug": "pmay-urban-gramin",
+    "name": "Pradhan Mantri Awas Yojana (PMAY - Urban / Gramin)",
+    "level": "Central",
+    "state": "All India",
+    "department": "Ministry of Housing and Urban Affairs / Ministry of Rural Development",
+    "category": "Housing",
+    "description": "Housing for All mission providing financial assistance and credit-linked interest subsidies to construct or purchase a pucca house.",
+    "benefits": "Financial assistance for rural pucca house construction (PMAY-G) or interest subsidy / financial aid for EWS, LIG, and MIG families (PMAY-U).",
+    "application_url": "https://pmaymis.gov.in/",
+    "eligibility_rules": [
+      {
+        "field": "owns_pucca_house",
+        "operator": "==",
+        "expected_value": false,
+        "explanation": "Beneficiary family must not own a pucca house anywhere in India."
+      },
+      {
+        "field": "availed_other_housing_scheme",
+        "operator": "==",
+        "expected_value": false,
+        "explanation": "Must not have availed benefits from any other government housing scheme."
+      },
+      {
+        "field": "annual_family_income",
+        "operator": "<=",
+        "expected_value": 1800000,
+        "explanation": "Family income must fall within EWS, LIG, or MIG category limits."
+      }
+    ],
+    "required_documents": [
+      { "document_name": "Aadhaar Card (all family members)", "requirement_type": "Mandatory" },
+      { "document_name": "Income Certificate / Proof of Income", "requirement_type": "Mandatory" },
+      { "document_name": "Bank Account Details", "requirement_type": "Mandatory" },
+      { "document_name": "Land / Property Ownership Documents", "requirement_type": "Conditional" }
+    ],
+    "source": {
+      "source_url": "https://www.myscheme.gov.in/schemes/pmay-u",
+      "verification_date": "2026-12-05",
+      "verification_status": "Verified"
+    }
+  },
+  {
+    "scheme_id": 4,
+    "slug": "sukanya-samriddhi-yojana",
+    "name": "Sukanya Samriddhi Yojana (SSY)",
+    "level": "Central",
+    "state": "All India",
+    "department": "Ministry of Finance",
+    "category": "Women and Child",
+    "description": "Small savings scheme under Beti Bachao Beti Padhao for the future education and marriage expenses of a girl child.",
+    "benefits": "High government-backed compound interest rate, Section 80C triple tax exemption, and up to 50% withdrawal for higher education after age 18.",
+    "application_url": "https://www.nsiindia.gov.in/",
+    "eligibility_rules": [
+      {
+        "field": "beneficiary_gender",
+        "operator": "==",
+        "expected_value": "Female",
+        "explanation": "Account can only be opened in the name of a girl child."
+      },
+      {
+        "field": "beneficiary_age",
+        "operator": "<",
+        "expected_value": 10,
+        "explanation": "Girl child must be below 10 years of age at the time of account opening."
+      },
+      {
+        "field": "citizenship",
+        "operator": "==",
+        "expected_value": "Indian",
+        "explanation": "Girl child must be a resident Indian citizen."
+      }
+    ],
+    "required_documents": [
+      { "document_name": "Birth Certificate of the Girl Child", "requirement_type": "Mandatory" },
+      { "document_name": "Identity and Address Proof of Parent/Guardian (Aadhaar/PAN)", "requirement_type": "Mandatory" },
+      { "document_name": "Passport-size Photographs of Child and Guardian", "requirement_type": "Mandatory" }
+    ],
+    "source": {
+      "source_url": "https://www.nsiindia.gov.in/",
+      "verification_date": "2026-12-05",
+      "verification_status": "Verified"
+    }
+  },
+  {
+    "scheme_id": 5,
+    "slug": "pm-mudra-yojana",
+    "name": "Pradhan Mantri Mudra Yojana (PMMY)",
+    "level": "Central",
+    "state": "All India",
+    "department": "Ministry of Finance",
+    "category": "Business and Entrepreneurship",
+    "description": "Collateral-free institutional micro-credit scheme supporting non-corporate, non-farm small and micro enterprises.",
+    "benefits": "Collateral-free loans under Shishu (up to Rs. 50,000), Kishor (Rs. 50,001–5 Lakh), Tarun (Rs. 5–10 Lakh), and Tarun Plus (Rs. 10–20 Lakh for entrepreneurs who have availed and successfully repaid a previous Tarun loan).",
+    "application_url": "https://www.jansamarth.in/",
+    "eligibility_rules": [
+      {
+        "field": "citizenship",
+        "operator": "==",
+        "expected_value": "Indian",
+        "explanation": "Applicant must be an Indian citizen."
+      },
+      {
+        "field": "age",
+        "operator": ">=",
+        "expected_value": 18,
+        "explanation": "Applicant must be at least 18 years old."
+      },
+      {
+        "field": "is_loan_defaulter",
+        "operator": "==",
+        "expected_value": false,
+        "explanation": "Applicant must not be a loan defaulter with any bank or financial institution."
+      },
+      {
+        "field": "has_business_plan",
+        "operator": "==",
+        "expected_value": true,
+        "explanation": "Must have a business plan for an income-generating non-farm or agri-allied enterprise."
+      }
+    ],
+    "required_documents": [
+      { "document_name": "Mudra Loan Application Form", "requirement_type": "Mandatory" },
+      { "document_name": "Aadhaar Card / PAN Card / Voter ID", "requirement_type": "Mandatory" },
+      { "document_name": "Business Plan / Project Report", "requirement_type": "Mandatory" },
+      { "document_name": "Bank Account Statement", "requirement_type": "Mandatory" },
+      { "document_name": "Caste Certificate (if SC/ST/OBC)", "requirement_type": "Conditional" }
+    ],
+    "source": {
+      "source_url": "https://www.myscheme.gov.in/schemes/pmmy",
+      "verification_date": "2026-12-05",
+      "verification_status": "Verified"
+    }
+  },
+  {
+    "scheme_id": 6,
+    "slug": "pmfby",
+    "name": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+    "level": "Central",
+    "state": "All India",
+    "department": "Ministry of Agriculture and Farmers Welfare",
+    "category": "Agriculture",
+    "description": "Crop insurance scheme protecting farmers against crop loss or damage from natural calamities, pests, and diseases.",
+    "benefits": "Subsidized crop insurance with maximum farmer premiums of 2% (Kharif), 1.5% (Rabi), and 5% (commercial/horticultural crops), plus direct claim payouts.",
+    "application_url": "https://pmfby.gov.in/",
+    "eligibility_rules": [
+      {
+        "field": "occupation",
+        "operator": "==",
+        "expected_value": "Farmer",
+        "explanation": "Open to landowner farmers, tenant farmers, and sharecroppers."
+      },
+      {
+        "field": "notified_crop_and_area",
+        "operator": "==",
+        "expected_value": true,
+        "explanation": "Farmer must be growing notified crops in notified areas."
+      }
+    ],
+    "required_documents": [
+      { "document_name": "Aadhaar Card", "requirement_type": "Mandatory" },
+      { "document_name": "Land Ownership or Tenancy/Lease Records (RoR/LPC)", "requirement_type": "Mandatory" },
+      { "document_name": "Bank Passbook Details", "requirement_type": "Mandatory" },
+      { "document_name": "Sowing Certificate / Crop Declaration Form", "requirement_type": "Mandatory" },
+      { "document_name": "Passport-size Photograph", "requirement_type": "Mandatory" }
+    ],
+    "source": {
+      "source_url": "https://www.myscheme.gov.in/schemes/pmfby",
+      "verification_date": "2026-12-05",
+      "verification_status": "Verified"
+    }
+  },
+  {
+    "scheme_id": 7,
+    "slug": "pm-ujjwala-yojana",
+    "name": "Pradhan Mantri Ujjwala Yojana (PMUY)",
+    "level": "Central",
+    "state": "All India",
+    "department": "Ministry of Petroleum and Natural Gas",
+    "category": "Social Welfare",
+    "description": "Provides deposit-free clean LPG cooking gas connections to adult women from poor and vulnerable households.",
+    "benefits": "Deposit-free LPG connection with Rs. 1,600 financial assistance (or Rs. 1,150 for 5 kg cylinder) and subsidized refills.",
+    "application_url": "https://www.pmuy.gov.in/",
+    "eligibility_rules": [
+      {
+        "field": "gender",
+        "operator": "==",
+        "expected_value": "Female",
+        "explanation": "Applicant must be a woman."
+      },
+      {
+        "field": "age",
+        "operator": ">=",
+        "expected_value": 18,
+        "explanation": "Applicant must be 18 years of age or older."
+      },
+      {
+        "field": "is_bpl_or_deprived",
+        "operator": "==",
+        "expected_value": true,
+        "explanation": "Must belong to a BPL, SC/ST, PMAY-G, AAY, or eligible deprived household."
+      },
+      {
+        "field": "has_existing_lpg",
+        "operator": "==",
+        "expected_value": false,
+        "explanation": "No existing LPG connection should be present in the same household."
+      }
+    ],
+    "required_documents": [
+      { "document_name": "PMUY KYC Application Form", "requirement_type": "Mandatory" },
+      { "document_name": "Aadhaar Card", "requirement_type": "Mandatory" },
+      { "document_name": "Ration Card / State Family Composition Document", "requirement_type": "Mandatory" },
+      { "document_name": "Bank Account Details", "requirement_type": "Mandatory" },
+      { "document_name": "Passport-size Photograph", "requirement_type": "Mandatory" },
+      { "document_name": "Migrant Self-Declaration", "requirement_type": "Conditional" }
+    ],
+    "source": {
+      "source_url": "https://www.myscheme.gov.in/schemes/pmuy",
+      "verification_date": "2026-12-05",
+      "verification_status": "Verified"
+    }
+  },
+  {
+    "scheme_id": 8,
+    "slug": "atal-pension-yojana",
+    "name": "Atal Pension Yojana (APY)",
+    "level": "Central",
+    "state": "All India",
+    "department": "Ministry of Finance",
+    "category": "Social Security and Pension",
+    "description": "Government-backed guaranteed pension scheme primarily for workers in the unorganized sector.",
+    "benefits": "Guaranteed monthly pension of Rs. 1,000 to Rs. 5,000 starting at age 60, with spouse continuation and corpus return to nominee.",
+    "application_url": "https://www.jansuraksha.gov.in/",
+    "eligibility_rules": [
+      {
+        "field": "citizenship",
+        "operator": "==",
+        "expected_value": "Indian",
+        "explanation": "Must be an Indian citizen."
+      },
+      {
+        "field": "age",
+        "operator": "between",
+        "expected_value": [18, 40],
+        "explanation": "Subscriber must be between 18 and 40 years of age."
+      },
+      {
+        "field": "is_income_tax_payer",
+        "operator": "==",
+        "expected_value": false,
+        "explanation": "Income tax payers are not eligible to open new APY accounts."
+      },
+      {
+        "field": "has_bank_account",
+        "operator": "==",
+        "expected_value": true,
+        "explanation": "Must hold a savings bank or post office account."
+      }
+    ],
+    "required_documents": [
+      { "document_name": "Aadhaar Card", "requirement_type": "Mandatory" },
+      { "document_name": "Savings Bank / Post Office Account Details", "requirement_type": "Mandatory" },
+      { "document_name": "Mobile Number", "requirement_type": "Mandatory" }
+    ],
+    "source": {
+      "source_url": "https://www.myscheme.gov.in/schemes/apy",
+      "verification_date": "2026-12-05",
+      "verification_status": "Verified"
+    }
+  },
+  {
+    "scheme_id": 9,
+    "slug": "pm-svanidhi",
+    "name": "PM Street Vendor's AtmaNirbhar Nidhi (PM SVANidhi)",
+    "level": "Central",
+    "state": "All India",
+    "department": "Ministry of Housing and Urban Affairs",
+    "category": "Business and Entrepreneurship",
+    "description": "Micro-credit facility providing affordable working capital loans to urban street vendors.",
+    "benefits": "Collateral-free working capital loans of Rs. 10,000, Rs. 20,000, and Rs. 50,000 in tranches, 7% interest subsidy, and digital cashback incentives.",
+    "application_url": "https://pmsvanidhi.mohua.gov.in/",
+    "eligibility_rules": [
+      {
+        "field": "occupation",
+        "operator": "==",
+        "expected_value": "Street Vendor",
+        "explanation": "Must be a street vendor engaged in vending in urban areas."
+      },
+      {
+        "field": "has_vending_certificate",
+        "operator": "==",
+        "expected_value": true,
+        "explanation": "Must hold a Certificate of Vending (CoV), ID card, or Letter of Recommendation (LoR) from ULB."
+      }
+    ],
+    "required_documents": [
+      { "document_name": "Certificate of Vending (CoV) / Letter of Recommendation (LoR)", "requirement_type": "Mandatory" },
+      { "document_name": "Aadhaar Card (linked to mobile number)", "requirement_type": "Mandatory" },
+      { "document_name": "Bank Account Details", "requirement_type": "Mandatory" }
+    ],
+    "source": {
+      "source_url": "https://www.myscheme.gov.in/schemes/pmsvanidhi",
+      "verification_date": "2026-12-05",
+      "verification_status": "Verified"
+    }
+  },
+  {
+    "scheme_id": 10,
+    "slug": "stand-up-india",
+    "name": "Stand Up India Scheme",
+    "level": "Central",
+    "state": "All India",
+    "department": "Ministry of Finance",
+    "category": "Business and Entrepreneurship",
+    "description": "Facilitates bank loans between Rs. 10 lakh and Rs. 1 crore for greenfield enterprises set up by SC/ST or women entrepreneurs.",
+    "benefits": "Composite bank loans from Rs. 10 Lakh to Rs. 1 Crore for setting up a first-time greenfield enterprise in manufacturing, services, or trading.",
+    "application_url": "https://www.standupmitra.in/",
+    "eligibility_rules": [
+      {
+        "field": "age",
+        "operator": ">=",
+        "expected_value": 18,
+        "explanation": "Entrepreneur must be 18 years or older."
+      },
+      {
+        "field": "is_sc_st_or_woman",
+        "operator": "==",
+        "expected_value": true,
+        "explanation": "Applicant must be an SC/ST and/or Woman entrepreneur."
+      },
+      {
+        "field": "is_greenfield_project",
+        "operator": "==",
+        "expected_value": true,
+        "explanation": "Loan is only for a first-time (greenfield) venture."
+      },
+      {
+        "field": "is_loan_defaulter",
+        "operator": "==",
+        "expected_value": false,
+        "explanation": "Borrower must not be in default to any bank or financial institution."
+      }
+    ],
+    "required_documents": [
+      { "document_name": "Identity and Address Proof (Aadhaar/PAN/Voter ID)", "requirement_type": "Mandatory" },
+      { "document_name": "Project Report / Business Plan", "requirement_type": "Mandatory" },
+      { "document_name": "Bank Account Statements", "requirement_type": "Mandatory" },
+      { "document_name": "SC/ST Caste Certificate (if applying under SC/ST)", "requirement_type": "Conditional" }
+    ],
+    "source": {
+      "source_url": "https://www.myscheme.gov.in/schemes/sui",
+      "verification_date": "2026-12-05",
+      "verification_status": "Verified"
+    }
+  },
+  {
+    "scheme_id": 11,
+    "slug": "pm-vishwakarma",
+    "name": "PM Vishwakarma Scheme",
+    "level": "Central",
+    "state": "All India",
+    "department": "Ministry of Micro, Small and Medium Enterprises",
+    "category": "Skill Development and Employment",
+    "description": "End-to-end support for traditional artisans and craftspeople engaged in 18 specified family-based trades.",
+    "benefits": "Vishwakarma ID & Certificate, Rs. 500/day training stipend, Rs. 15,000 toolkit grant, and collateral-free loans up to Rs. 3 Lakh at 5% interest.",
+    "application_url": "https://pmvishwakarma.gov.in/",
+    "eligibility_rules": [
+      {
+        "field": "age",
+        "operator": ">=",
+        "expected_value": 18,
+        "explanation": "Minimum age of 18 years on the date of registration."
+      },
+      {
+        "field": "is_traditional_artisan",
+        "operator": "==",
+        "expected_value": true,
+        "explanation": "Must work in one of the 18 specified traditional trades in the unorganized sector."
+      },
+      {
+        "field": "is_govt_employee",
+        "operator": "==",
+        "expected_value": false,
+        "explanation": "Persons in government employment and their family members are excluded."
+      }
+    ],
+    "required_documents": [
+      { "document_name": "Aadhaar Card", "requirement_type": "Mandatory" },
+      { "document_name": "Aadhaar-linked Mobile Number", "requirement_type": "Mandatory" },
+      { "document_name": "Bank Account Passbook", "requirement_type": "Mandatory" },
+      { "document_name": "Ration Card (or family members' Aadhaar details)", "requirement_type": "Mandatory" }
+    ],
+    "source": {
+      "source_url": "https://www.myscheme.gov.in/schemes/pm-vishwakarma",
+      "verification_date": "2026-12-05",
+      "verification_status": "Verified"
+    }
+  },
+  {
+    "scheme_id": 12,
+    "slug": "pmmvy",
+    "name": "Pradhan Mantri Matru Vandana Yojana (PMMVY)",
+    "level": "Central",
+    "state": "All India",
+    "department": "Ministry of Women and Child Development",
+    "category": "Women and Child",
+    "description": "Maternity benefit program providing direct cash incentives to pregnant women and lactating mothers.",
+    "benefits": "Rs. 5,000 in installments for the first child and Rs. 6,000 for the second child if the second child is a girl.",
+    "application_url": "https://pmmvy.wcd.gov.in/",
+    "eligibility_rules": [
+      {
+        "field": "gender",
+        "operator": "==",
+        "expected_value": "Female",
+        "explanation": "Beneficiary must be a pregnant woman or lactating mother."
+      },
+      {
+        "field": "age",
+        "operator": ">=",
+        "expected_value": 19,
+        "explanation": "Beneficiary must meet minimum maternal age criteria (19+ years)."
+      },
+      {
+        "field": "receives_paid_maternity_leave",
+        "operator": "==",
+        "expected_value": false,
+        "explanation": "Women receiving paid maternity leave from central/state/PSU employment are excluded."
+      }
+    ],
+    "required_documents": [
+      { "document_name": "Mother and Child Protection (MCP) Card", "requirement_type": "Mandatory" },
+      { "document_name": "Aadhaar Card / Permitted Identity Proof", "requirement_type": "Mandatory" },
+      { "document_name": "Aadhaar-seeded DBT-enabled Bank/Post Office Passbook", "requirement_type": "Mandatory" },
+      { "document_name": "Application Form 1-A", "requirement_type": "Mandatory" }
+    ],
+    "source": {
+      "source_url": "https://www.myscheme.gov.in/schemes/pmmvy",
+      "verification_date": "2026-12-05",
+      "verification_status": "Verified"
+    }
+  },
+  {
+    "scheme_id": 13,
+    "slug": "pm-surya-ghar",
+    "name": "PM Surya Ghar: Muft Bijli Yojana",
+    "level": "Central",
+    "state": "All India",
+    "department": "Ministry of New and Renewable Energy",
+    "category": "Energy and Housing",
+    "description": "National rooftop solar scheme helping households install solar panels to get free electricity up to 300 units/month.",
+    "benefits": "Direct subsidy of Rs. 30,000 (1 kW), Rs. 60,000 (2 kW), and Rs. 78,000 (3 kW or above), plus up to 300 units/month free electricity.",
+    "application_url": "https://pmsuryaghar.gov.in/",
+    "eligibility_rules": [
+      {
+        "field": "citizenship",
+        "operator": "==",
+        "expected_value": "Indian",
+        "explanation": "Applicant must be an Indian citizen."
+      },
+      {
+        "field": "owns_residential_roof",
+        "operator": "==",
+        "expected_value": true,
+        "explanation": "Must own a residential house with a suitable roof for solar installation."
+      },
+      {
+        "field": "has_electricity_connection",
+        "operator": "==",
+        "expected_value": true,
+        "explanation": "Must have a valid residential electricity connection with a local DISCOM."
+      },
+      {
+        "field": "availed_other_solar_subsidy",
+        "operator": "==",
+        "expected_value": false,
+        "explanation": "Must not have previously availed any other solar panel subsidy."
+      }
+    ],
+    "required_documents": [
+      { "document_name": "Aadhaar Card", "requirement_type": "Mandatory" },
+      { "document_name": "Latest Electricity Bill", "requirement_type": "Mandatory" },
+      { "document_name": "Bank Account Details", "requirement_type": "Mandatory" },
+      { "document_name": "Roof Ownership Proof / Permission Certificate", "requirement_type": "Mandatory" },
+      { "document_name": "Passport-size Photograph", "requirement_type": "Mandatory" }
+    ],
+    "source": {
+      "source_url": "https://www.myscheme.gov.in/schemes/pmsgmby",
+      "verification_date": "2026-12-05",
+      "verification_status": "Verified"
+    }
+  },
+  {
+    "scheme_id": 14,
+    "slug": "pm-usp-csss",
+    "name": "PM-USP Central Sector Scheme of Scholarship for College and University Students",
+    "level": "Central",
+    "state": "All India",
+    "department": "Ministry of Education",
+    "category": "Education",
+    "description": "Merit-cum-means scholarship via National Scholarship Portal supporting meritorious students from low-income families in higher education.",
+    "benefits": "Financial support of Rs. 12,000 per annum for the first 3 years of graduation, and Rs. 20,000 per annum for post-graduation and the 4th/5th year of professional/integrated courses.",
+    "application_url": "https://scholarships.gov.in/",
+    "eligibility_rules": [
+      {
+        "field": "class12_percentile",
+        "operator": ">=",
+        "expected_value": 80,
+        "explanation": "Student must be above the 80th percentile in Class 12th board exams."
+      },
+      {
+        "field": "annual_family_income",
+        "operator": "<",
+        "expected_value": 800000,
+        "explanation": "Total annual family income must be below Rs. 8,00,000."
+      },
+      {
+        "field": "enrolled_in_regular_degree",
+        "operator": "==",
+        "expected_value": true,
+        "explanation": "Must be pursuing a regular undergraduate/postgraduate course in a recognized institution."
+      }
+    ],
+    "required_documents": [
+      { "document_name": "Aadhaar Card", "requirement_type": "Mandatory" },
+      { "document_name": "Class 12th Marksheet", "requirement_type": "Mandatory" },
+      { "document_name": "Family Income Certificate", "requirement_type": "Mandatory" },
+      { "document_name": "College Admission / Enrollment Proof", "requirement_type": "Mandatory" },
+      { "document_name": "Aadhaar-seeded Bank Passbook", "requirement_type": "Mandatory" },
+      { "document_name": "Caste / Category Certificate", "requirement_type": "Conditional" }
+    ],
+    "source": {
+      "source_url": "https://www.myscheme.gov.in/schemes/csss-cus",
+      "verification_date": "2026-12-05",
+      "verification_status": "Verified"
+    }
+  },
+  {
+    "scheme_id": 15,
+    "slug": "pmjdy",
+    "name": "Pradhan Mantri Jan Dhan Yojana (PMJDY)",
+    "level": "Central",
+    "state": "All India",
+    "department": "Ministry of Finance",
+    "category": "Financial Inclusion",
+    "description": "National Mission for Financial Inclusion providing zero-balance basic savings bank accounts, RuPay debit cards, and insurance cover.",
+    "benefits": "Zero-balance BSBDA account, RuPay Debit Card, up to Rs. 2 Lakh accidental insurance cover, and up to Rs. 10,000 overdraft facility.",
+    "application_url": "https://pmjdy.gov.in/",
+    "eligibility_rules": [
+      {
+        "field": "citizenship",
+        "operator": "==",
+        "expected_value": "Indian",
+        "explanation": "Applicant must be an Indian citizen."
+      },
+      {
+        "field": "age",
+        "operator": ">=",
+        "expected_value": 10,
+        "explanation": "Applicant must be 10 years of age or older."
+      }
+    ],
+    "required_documents": [
+      { "document_name": "Aadhaar Card / PAN / Voter ID / Driving License / NREGA Job Card", "requirement_type": "Mandatory" },
+      { "document_name": "Passport-size Photograph", "requirement_type": "Mandatory" }
+    ],
+    "source": {
+      "source_url": "https://www.myscheme.gov.in/schemes/pmjdy",
+      "verification_date": "2026-12-05",
+      "verification_status": "Verified"
+    }
+  },
+  {
+    "scheme_id": 16,
+    "slug": "mp-ladli-behna",
+    "name": "Mukhyamantri Ladli Behna Yojana",
+    "level": "State",
+    "state": "Madhya Pradesh",
+    "department": "Women and Child Development Department, Government of Madhya Pradesh",
+    "category": "Women and Child",
+    "description": "State financial assistance scheme promoting economic independence, health, and nutrition of women in Madhya Pradesh.",
+    "benefits": "Direct monthly financial assistance of Rs. 1,500 per month transferred via DBT to the beneficiary's Aadhaar-linked bank account.",
+    "application_url": "https://cmladlibahna.mp.gov.in/",
+    "eligibility_rules": [
+      {
+        "field": "state",
+        "operator": "==",
+        "expected_value": "Madhya Pradesh",
+        "explanation": "Must be a permanent resident of Madhya Pradesh."
+      },
+      {
+        "field": "gender",
+        "operator": "==",
+        "expected_value": "Female",
+        "explanation": "Beneficiary must be a woman."
+      },
+      {
+        "field": "age",
+        "operator": "between",
+        "expected_value": [21, 60],
+        "explanation": "Age must be between 21 and 60 years as of January 1 of the application year."
+      },
+      {
+        "field": "annual_family_income",
+        "operator": "<=",
+        "expected_value": 250000,
+        "explanation": "Combined annual family income must not exceed Rs. 2,50,000."
+      },
+      {
+        "field": "is_income_tax_payer",
+        "operator": "==",
+        "expected_value": false,
+        "explanation": "No family member should be an income tax payer."
+      }
+    ],
+    "required_documents": [
+      { "document_name": "Samagra Family ID and Member ID", "requirement_type": "Mandatory" },
+      { "document_name": "Aadhaar Card", "requirement_type": "Mandatory" },
+      { "document_name": "Aadhaar-linked DBT-enabled Bank Account", "requirement_type": "Mandatory" },
+      { "document_name": "Mobile Number registered with Samagra", "requirement_type": "Mandatory" }
+    ],
+    "source": {
+      "source_url": "https://cmladlibahna.mp.gov.in/",
+      "verification_date": "2026-12-05",
+      "verification_status": "Verified"
+    }
+  },
+  {
+    "scheme_id": 17,
+    "slug": "mp-sambal-2",
+    "name": "Mukhyamantri Jan Kalyan (Sambal 2.0) Yojana",
+    "level": "State",
+    "state": "Madhya Pradesh",
+    "department": "Labour Department, Government of Madhya Pradesh",
+    "category": "Social Security and Labour",
+    "description": "Social security scheme providing financial and accident assistance to unorganized sector workers in Madhya Pradesh.",
+    "benefits": "Rs. 4,00,000 for accidental death, Rs. 2,00,000 for normal death/permanent disability, Rs. 1,00,000 for partial disability, and Rs. 5,000 funeral assistance.",
+    "application_url": "https://sambal.mp.gov.in/",
+    "eligibility_rules": [
+      {
+        "field": "state",
+        "operator": "==",
+        "expected_value": "Madhya Pradesh",
+        "explanation": "Must be a resident of Madhya Pradesh."
+      },
+      {
+        "field": "is_unorganized_worker",
+        "operator": "==",
+        "expected_value": true,
+        "explanation": "Must be an unorganized sector worker."
+      },
+      {
+        "field": "age",
+        "operator": "between",
+        "expected_value": [19, 60],
+        "explanation": "Applicant age must be between 19 and 60 years."
+      },
+      {
+        "field": "is_income_tax_payer",
+        "operator": "==",
+        "expected_value": false,
+        "explanation": "Must not be an income tax payer or government employee."
+      }
+    ],
+    "required_documents": [
+      { "document_name": "Samagra ID / Family ID", "requirement_type": "Mandatory" },
+      { "document_name": "Aadhaar Card", "requirement_type": "Mandatory" },
+      { "document_name": "Aadhaar-linked DBT Bank Account Details", "requirement_type": "Mandatory" },
+      { "document_name": "Occupation Certificate", "requirement_type": "Conditional" }
+    ],
+    "source": {
+      "source_url": "https://sambal.mp.gov.in/",
+      "verification_date": "2026-12-05",
+      "verification_status": "Verified"
+    }
+  },
+  {
+    "scheme_id": 18,
+    "slug": "mp-mmvy",
+    "name": "Mukhyamantri Medhavi Vidyarthi Yojana (MMVY)",
+    "level": "State",
+    "state": "Madhya Pradesh",
+    "department": "Department of Higher Education / Technical Education, Government of Madhya Pradesh",
+    "category": "Education",
+    "description": "Higher education scholarship providing full tuition fee waiver/reimbursement to meritorious students of Madhya Pradesh.",
+    "benefits": "100% tuition fee waiver/reimbursement for approved undergraduate and professional courses (Engineering, Medical, Law, etc.).",
+    "application_url": "https://medhavikalyan.mp.gov.in/",
+    "eligibility_rules": [
+      {
+        "field": "state",
+        "operator": "==",
+        "expected_value": "Madhya Pradesh",
+        "explanation": "Must be a permanent resident of Madhya Pradesh."
+      },
+      {
+        "field": "class12_percentage",
+        "operator": ">=",
+        "expected_value": 70,
+        "explanation": "Must have scored >=70% in MP Board Class 12 (or >=85% in CBSE/ICSE)."
+      },
+      {
+        "field": "annual_family_income",
+        "operator": "<",
+        "expected_value": 800000,
+        "explanation": "Annual family income must be less than Rs. 8,00,000."
+      },
+      {
+        "field": "admitted_to_approved_course",
+        "operator": "==",
+        "expected_value": true,
+        "explanation": "Must have secured admission in an approved UG/professional course."
+      }
+    ],
+    "required_documents": [
+      { "document_name": "Samagra ID", "requirement_type": "Mandatory" },
+      { "document_name": "Aadhaar Card", "requirement_type": "Mandatory" },
+      { "document_name": "Class 12th Marksheet", "requirement_type": "Mandatory" },
+      { "document_name": "Family Income Certificate", "requirement_type": "Mandatory" },
+      { "document_name": "College Admission Letter and Fee Structure", "requirement_type": "Mandatory" },
+      { "document_name": "Bank Passbook Details", "requirement_type": "Mandatory" }
+    ],
+    "source": {
+      "source_url": "https://www.myscheme.gov.in/schemes/mmvy",
+      "verification_date": "2026-12-05",
+      "verification_status": "Verified"
+    }
+  },
+  {
+    "scheme_id": 19,
+    "slug": "mp-ladli-laxmi",
+    "name": "Ladli Laxmi Yojana",
+    "level": "State",
+    "state": "Madhya Pradesh",
+    "department": "Women and Child Development Department, Government of Madhya Pradesh",
+    "category": "Women and Child",
+    "description": "State welfare scheme ensuring educational and financial security for girl children born in Madhya Pradesh.",
+    "benefits": "Educational milestone scholarships (Rs. 2,000 in Class 6, Rs. 4,000 in Class 9, Rs. 6,000 in Class 11 & 12) plus higher education/lumpsum assurance.",
+    "application_url": "https://ladlilaxmi.mp.gov.in/",
+    "eligibility_rules": [
+      {
+        "field": "state",
+        "operator": "==",
+        "expected_value": "Madhya Pradesh",
+        "explanation": "Parents must be permanent residents of Madhya Pradesh."
+      },
+      {
+        "field": "beneficiary_gender",
+        "operator": "==",
+        "expected_value": "Female",
+        "explanation": "Beneficiary must be a girl child."
+      },
+      {
+        "field": "registered_at_anganwadi",
+        "operator": "==",
+        "expected_value": true,
+        "explanation": "Girl child must be registered at a local Anganwadi center."
+      },
+      {
+        "field": "is_income_tax_payer",
+        "operator": "==",
+        "expected_value": false,
+        "explanation": "Family should not be income tax payers."
+      }
+    ],
+    "required_documents": [
+      { "document_name": "Girl Child Samagra ID and Family ID", "requirement_type": "Mandatory" },
+      { "document_name": "Birth Certificate of the Girl Child", "requirement_type": "Mandatory" },
+      { "document_name": "Passport-size Photograph of Girl Child with Parents", "requirement_type": "Mandatory" },
+      { "document_name": "Family Planning Certificate (if second child)", "requirement_type": "Conditional" }
+    ],
+    "source": {
+      "source_url": "https://ladlilaxmi.mp.gov.in/",
+      "verification_date": "2026-12-05",
+      "verification_status": "Verified"
+    }
+  },
+  {
+    "scheme_id": 20,
+    "slug": "mp-kisan-kalyan",
+    "name": "Mukhyamantri Kisan Kalyan Yojana",
+    "level": "State",
+    "state": "Madhya Pradesh",
+    "department": "Revenue Department, Government of Madhya Pradesh",
+    "category": "Agriculture",
+    "description": "State top-up income support scheme for PM-KISAN beneficiary farmers in Madhya Pradesh.",
+    "benefits": "Additional Rs. 6,000 per year in three installments of Rs. 2,000 via DBT (total Rs. 12,000/year when combined with PM-KISAN).",
+    "application_url": "https://saara.mp.gov.in/",
+    "eligibility_rules": [
+      {
+        "field": "state",
+        "operator": "==",
+        "expected_value": "Madhya Pradesh",
+        "explanation": "Must be a permanent resident of Madhya Pradesh."
+      },
+      {
+        "field": "is_pm_kisan_beneficiary",
+        "operator": "==",
+        "expected_value": true,
+        "explanation": "Must already be a registered and eligible beneficiary under PM-KISAN."
+      },
+      {
+        "field": "is_income_tax_payer",
+        "operator": "==",
+        "expected_value": false,
+        "explanation": "Family must not include income tax payers."
+      }
+    ],
+    "required_documents": [
+      { "document_name": "Aadhaar Card", "requirement_type": "Mandatory" },
+      { "document_name": "Land Records (Khasra / Khatauni / MP Saara)", "requirement_type": "Mandatory" },
+      { "document_name": "PM-KISAN Registration Number", "requirement_type": "Mandatory" },
+      { "document_name": "Aadhaar-linked Bank Passbook", "requirement_type": "Mandatory" }
+    ],
+    "source": {
+      "source_url": "https://saara.mp.gov.in/",
+      "verification_date": "2026-12-05",
+      "verification_status": "Verified"
+    }
+  },
+  {
+    "scheme_id": 21,
+    "slug": "mp-gaon-ki-beti",
+    "name": "Gaon Ki Beti Yojana",
+    "level": "State",
+    "state": "Madhya Pradesh",
+    "department": "Department of Higher Education, Government of Madhya Pradesh",
+    "category": "Education",
+    "description": "Scholarship encouraging rural girl students in Madhya Pradesh to pursue higher education after Class 12.",
+    "benefits": "Rs. 500/month for 10 months (Rs. 5,000/year) for general courses, or Rs. 750/month for 10 months (Rs. 7,500/year) for Engineering/Medical streams.",
+    "application_url": "https://hescholarship.mp.gov.in/",
+    "eligibility_rules": [
+      {
+        "field": "state",
+        "operator": "==",
+        "expected_value": "Madhya Pradesh",
+        "explanation": "Must be a resident of Madhya Pradesh."
+      },
+      {
+        "field": "gender",
+        "operator": "==",
+        "expected_value": "Female",
+        "explanation": "Applicant must be a girl student."
+      },
+      {
+        "field": "residence_area",
+        "operator": "==",
+        "expected_value": "Rural",
+        "explanation": "Must reside in a rural area of Madhya Pradesh."
+      },
+      {
+        "field": "class12_percentage",
+        "operator": ">=",
+        "expected_value": 60,
+        "explanation": "Must have passed Class 12 with at least 60% marks."
+      }
+    ],
+    "required_documents": [
+      { "document_name": "Samagra ID / Gaon Ki Beti Certificate", "requirement_type": "Mandatory" },
+      { "document_name": "Class 12th Marksheet", "requirement_type": "Mandatory" },
+      { "document_name": "College Admission Receipt / Code", "requirement_type": "Mandatory" },
+      { "document_name": "Aadhaar-linked Bank Account Details", "requirement_type": "Mandatory" },
+      { "document_name": "Passport-size Photograph", "requirement_type": "Mandatory" }
+    ],
+    "source": {
+      "source_url": "https://www.myscheme.gov.in/schemes/gkby",
+      "verification_date": "2026-12-05",
+      "verification_status": "Verified"
+    }
+  },
+  {
+    "scheme_id": 22,
+    "slug": "mp-seekho-kamao",
+    "name": "Mukhyamantri Seekho Kamao Yojana (MMSKY)",
+    "level": "State",
+    "state": "Madhya Pradesh",
+    "department": "Technical Education, Skill Development and Employment Department, Government of Madhya Pradesh",
+    "category": "Skill Development and Employment",
+    "description": "Earn While You Learn on-the-job training scheme for educated youth in Madhya Pradesh.",
+    "benefits": "Monthly stipend during training: Rs. 8,000 (12th pass), Rs. 8,500 (ITI), Rs. 9,000 (Diploma), Rs. 10,000 (Graduate or higher).",
+    "application_url": "https://mmsky.mp.gov.in/",
+    "eligibility_rules": [
+      {
+        "field": "state",
+        "operator": "==",
+        "expected_value": "Madhya Pradesh",
+        "explanation": "Must be a resident of Madhya Pradesh."
+      },
+      {
+        "field": "age",
+        "operator": "between",
+        "expected_value": [18, 29],
+        "explanation": "Applicant age must be between 18 and 29 years."
+      },
+      {
+        "field": "min_education",
+        "operator": ">=",
+        "expected_value": "Class 12",
+        "explanation": "Must have passed at least Class 12th, ITI, Diploma, or Graduation."
+      }
+    ],
+    "required_documents": [
+      { "document_name": "Samagra ID", "requirement_type": "Mandatory" },
+      { "document_name": "Aadhaar Card", "requirement_type": "Mandatory" },
+      { "document_name": "Educational Qualification Marksheets / Degrees", "requirement_type": "Mandatory" },
+      { "document_name": "Aadhaar-linked DBT Bank Account", "requirement_type": "Mandatory" }
+    ],
+    "source": {
+      "source_url": "https://www.myscheme.gov.in/schemes/mmsky",
+      "verification_date": "2026-12-05",
+      "verification_status": "Verified"
+    }
+  },
+  {
+    "scheme_id": 23,
+    "slug": "mp-samajik-suraksha-pension",
+    "name": "Madhya Pradesh Samagra Samajik Suraksha Pension (SSSP)",
+    "level": "State",
+    "state": "Madhya Pradesh",
+    "department": "Department of Social Justice and Empowerment of Persons with Disabilities, Government of Madhya Pradesh",
+    "category": "Social Security and Pension",
+    "description": "Monthly social security pension for elderly citizens, widows, persons with disabilities, and destitute individuals living below the poverty line in MP.",
+    "benefits": "Monthly pension of Rs. 600 per month transferred directly via DBT into the beneficiary's Aadhaar-linked bank account.",
+    "application_url": "https://socialsecurity.mp.gov.in/",
+    "eligibility_rules": [
+      {
+        "field": "state",
+        "operator": "==",
+        "expected_value": "Madhya Pradesh",
+        "explanation": "Must be a permanent resident of Madhya Pradesh."
+      },
+      {
+        "field": "is_bpl",
+        "operator": "==",
+        "expected_value": true,
+        "explanation": "Must belong to a Below Poverty Line (BPL) family."
+      },
+      {
+        "field": "age",
+        "operator": ">=",
+        "expected_value": 60,
+        "explanation": "For Old Age Pension, age must be 60 years or older (disability/widow sub-categories have specific criteria)."
+      }
+    ],
+    "required_documents": [
+      { "document_name": "Samagra ID", "requirement_type": "Mandatory" },
+      { "document_name": "Age Proof (Aadhaar / Voter ID / Birth Certificate)", "requirement_type": "Mandatory" },
+      { "document_name": "BPL Card / Family ID", "requirement_type": "Mandatory" },
+      { "document_name": "DBT-enabled Bank Passbook", "requirement_type": "Mandatory" },
+      { "document_name": "Passport-size Photographs", "requirement_type": "Mandatory" },
+      { "document_name": "40%+ Disability Certificate or Husband's Death Certificate", "requirement_type": "Conditional" }
+    ],
+    "source": {
+      "source_url": "https://www.myscheme.gov.in/schemes/ssspy-mp",
+      "verification_date": "2026-12-05",
+      "verification_status": "Verified"
+    }
+  },
+  {
+    "scheme_id": 24,
+    "slug": "mp-udyam-kranti",
+    "name": "Mukhyamantri Udyam Kranti Yojana (MMUKY)",
+    "level": "State",
+    "state": "Madhya Pradesh",
+    "department": "Department of Micro, Small and Medium Enterprises, Government of Madhya Pradesh",
+    "category": "Business and Entrepreneurship",
+    "description": "Collateral-free bank loan and interest subsidy scheme for educated youth of Madhya Pradesh to set up new manufacturing, service, or trading enterprises.",
+    "benefits": "Collateral-free loans from Rs. 1 Lakh to Rs. 50 Lakhs (manufacturing) or Rs. 25 Lakhs (service/trading), 3% annual interest subsidy for 7 years, and credit guarantee fee reimbursement.",
+    "application_url": "https://samast.mponline.gov.in/",
+    "eligibility_rules": [
+      {
+        "field": "state",
+        "operator": "==",
+        "expected_value": "Madhya Pradesh",
+        "explanation": "Must be a permanent resident of Madhya Pradesh."
+      },
+      {
+        "field": "age",
+        "operator": "between",
+        "expected_value": [18, 45],
+        "explanation": "Applicant must be between 18 and 45 years of age."
+      },
+      {
+        "field": "min_education",
+        "operator": ">=",
+        "expected_value": "Class 8",
+        "explanation": "Minimum Class 8th passed."
+      },
+      {
+        "field": "annual_family_income",
+        "operator": "<=",
+        "expected_value": 1200000,
+        "explanation": "Annual family income must not exceed Rs. 12 Lakhs."
+      },
+      {
+        "field": "is_loan_defaulter",
+        "operator": "==",
+        "expected_value": false,
+        "explanation": "Must not be a loan defaulter with any bank or financial institution."
+      }
+    ],
+    "required_documents": [
+      { "document_name": "Aadhaar Card", "requirement_type": "Mandatory" },
+      { "document_name": "MP Domicile Certificate / Residence Proof", "requirement_type": "Mandatory" },
+      { "document_name": "Class 8th / 12th Marksheet", "requirement_type": "Mandatory" },
+      { "document_name": "Family Income Certificate", "requirement_type": "Mandatory" },
+      { "document_name": "Project Report / Business Plan", "requirement_type": "Mandatory" },
+      { "document_name": "PAN Card and Bank Account Details", "requirement_type": "Mandatory" },
+      { "document_name": "Machinery / Equipment Quotations", "requirement_type": "Conditional" },
+      { "document_name": "Caste Certificate (SC/ST/OBC/Minority)", "requirement_type": "Conditional" }
+    ],
+    "source": {
+      "source_url": "https://samast.mponline.gov.in/",
+      "verification_date": "2026-12-05",
+      "verification_status": "Verified"
+    }
+  }
+]
